@@ -1,0 +1,21 @@
+# Core ML & Data
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+
+# Backend
+flask
+flask-cors
+
+# Database (SQLite/Postgres compatibility)
+sqlalchemy
+
+# Utils
+matplotlib
+seaborn
+
+# Notebook (for training & experiments)
+jupyter
+notebook
